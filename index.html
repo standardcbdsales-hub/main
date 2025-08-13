@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>StandardCBD — Brand Profile & Official Link</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Independent brand profile page for StandardCBD (Standard Extracts) with an official website link." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="StandardCBD — Brand Profile" />
+  <meta property="og:description" content="Independent brand profile page for StandardCBD (Standard Extracts) with an official website link." />
+  <meta property="og:type" content="website" />
+  <!-- (Optional) If you add a banner image later, set og:image as well -->
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="StandardCBD — Brand Profile" />
+  <meta name="twitter:description" content="Independent brand profile page for StandardCBD (Standard Extracts) with an official website link." />
+
+  <!-- Canonical (self) -->
+  <link rel="canonical" href="" />
+
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      line-height: 1.6; margin: 0; padding: 0; background: #fafafa; color: #111;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; }
+    .card {
+      background: #fff; border: 1px solid #eee; border-radius: 14px;
+      padding: 2rem; box-shadow: 0 10px 25px rgba(0,0,0,.05);
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 2rem; }
+    .sub { color: #666; margin-bottom: 1.25rem; }
+    .badge {
+      display: inline-block; padding: .35rem .6rem; border-radius: 999px;
+      background: #f1f5ff; color: #2b57f0; font-weight: 600; font-size: .8rem;
+      border: 1px solid #e3eaff; margin-bottom: 1rem;
+    }
+    a.main-link {
+      display: inline-flex; align-items: center; gap: .5rem;
+      font-weight: 700; text-decoration: none; color: #0a7cff;
+      border: 2px solid #0a7cff; padding: .6rem 1rem; border-radius: 10px;
+    }
+    a.main-link:focus, a.main-link:hover { background: #eaf3ff; }
+    .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 1.2rem; }
+    .item { background: #fcfcfc; border: 1px solid #eee; border-radius: 10px; padding: 1rem; }
+    .muted { color: #666; font-size: .95rem; }
+    footer { margin-top: 1.5rem; color: #777; font-size: .9rem; }
+    code { background: #f6f8fa; border: 1px solid #eee; padding: .15rem .35rem; border-radius: 6px; }
+  </style>
+
+  <!-- Minimal Organization Schema for trust + clarity -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "StandardCBD (Standard Extracts)",
+    "url": "https://standardcbd.com/",
+    "description": "Brand profile & reference page linking to the official StandardCBD website."
+  }
+  </script>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card" itemscope itemtype="https://schema.org/Brand">
+      <span class="badge">Brand Profile</span>
+      <h1 itemprop="name">StandardCBD — Standard Extracts</h1>
+      <p class="sub">Independent profile page with an official website link (for reference & discovery).</p>
+
+      <p itemprop="description">
+        StandardCBD (Standard Extracts) multi-cannabinoid products provide a range of options for adult consumers in permitted regions.
+        For authentic details, specs, availability, policies, and lab information, always use the official website:
+      </p>
+
+      <!-- ✅ Dofollow backlink -->
+      <p>
+        <a class="main-link" href="https://standardcbd.com/" target="_blank" rel="noopener">
+          Visit Official Website — standardcbd.com
+          <span aria-hidden="true">↗</span>
+        </a>
+      </p>
+
+      <section class="grid" aria-label="Highlights">
+        <div class="item">
+          <strong>About</strong>
+          <p class="muted">This page simply helps users discover the official brand domain and reduce confusion from look-alike sites.</p>
+        </div>
+        <div class="item">
+          <strong>Disclaimer</strong>
+          <p class="muted">This is not the official site. Always verify age, local laws, and product suitability on the official domain.</p>
+        </div>
+        <div class="item">
+          <strong>Contact & Policies</strong>
+          <p class="muted">For customer support, shipping, returns, and lab reports, refer only to the official website above.</p>
+        </div>
+      </section>
+
+      <footer>
+        <p>Last updated: <time datetime="2025-08-13">August 13, 2025</time></p>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Optional tiny enhancement: set canonical href to current URL at runtime -->
+  <script>
+    (function () {
+      try {
+        var link = document.querySelector('link[rel="canonical"]');
+        if (link) link.setAttribute('href', window.location.href);
+      } catch (e) {}
+    })();
+  </script>
+</body>
+</html>
